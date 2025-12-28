@@ -1,0 +1,56 @@
+[gd_scene load_steps=2 format=3 uid="uid://bxui81cfcdcv3"]
+
+[ext_resource type="Script" uid="uid://bi8oibciaeros" path="res://Scenes/ending_collection.gd" id="1_qopa5"]
+
+[node name="EndingCollection" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qopa5")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.45008558, 0.73539996, 0.9580342, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LeftPanel" type="ScrollContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ListContainer" type="VBoxContainer" parent="HBoxContainer/LeftPanel"]
+layout_mode = 2
+
+[node name="RightPanel" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ConditionLabel" type="Label" parent="HBoxContainer/RightPanel"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="HBoxContainer/RightPanel"]
+layout_mode = 2
+
+[node name="DescLabel" type="Label" parent="HBoxContainer/RightPanel"]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="."]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+text = "menu"
